@@ -13,7 +13,7 @@ Personal portfolio website summarising my DevOps projects, skills and training. 
   - [Configuration Management with Ansible](https://github.com/yousefsalemW/containerization-with-Ansible)
   - [Hardened Container Image](https://github.com/yousefsalemW/vprofile-Dockerised)
   - Magistrala IoT Platform (volunteer contribution)
-- **Alnaqib's Journey** — my public learning archive: [Alnaqib-s-Journey](https://github.com/yousefsalemW/Alnaqib-s-Journey)
+- **Yousef Salem's Journey** — my public learning archive: [Yousef-Salem-Journey](https://github.com/yousefsalemW/Yousef-Salem-Journey)
 - **Skills**, **Education and training**, and **Contact**
 - **Download CV** — the CV PDF is embedded in the page, so the download works without a separate file
 
